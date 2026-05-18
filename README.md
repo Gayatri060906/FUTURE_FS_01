@@ -10,7 +10,7 @@ This is my personal portfolio website built using HTML, CSS, and JavaScript.
 - Contact Section with GitHub & LinkedIn
 
 ## Live Demo
-(Add your Netlify link here)
+https://earnest-arithmetic-97754d.netlify.app
 
 ## Author
 Gayatri
